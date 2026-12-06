@@ -1,4 +1,5 @@
-﻿'use client';
+﻿//D:\Desktop\-\startup\shopWeb\components\product\ProductVariantSelector.tsx
+'use client';
 
 import { useState } from 'react';
 

@@ -6,6 +6,14 @@ export type Category = {
   image_url: string | null;
 };
 
+export type ProductVariant = {
+  id: string;
+  sku: string;
+  attributes: Record<string, string>;
+  price: number | null;
+  stock: number;
+};
+
 export type Product = {
   id: string;
   category_id: string | null;
@@ -17,10 +25,14 @@ export type Product = {
   stock: number;
   images: string[];
   is_active: boolean;
+  variants?: ProductVariant[];
 };
 
 export type CartItem = {
   product_id: string;
+  variant_id?: string | null;
+  variant_sku?: string | null;
+  variant_options?: Record<string, string> | null;
   name: string;
   price: number;
   image: string | null;

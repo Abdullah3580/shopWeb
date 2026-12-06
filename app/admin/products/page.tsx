@@ -1,3 +1,4 @@
+//D:\Desktop\-\startup\shopWeb\app\admin\products\page.tsx
 "use client";
 
 import { FormEvent, useEffect, useState } from "react";
